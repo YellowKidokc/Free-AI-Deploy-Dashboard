@@ -2,7 +2,7 @@
 # CLOUDFLARE WORKER CONFIG
 # ═══════════════════════════════════════════════════════════════
 
-name = "fitforge-ai"
+name = "free-ai-deploy-dashboard"
 main = "src/index.js"
 compatibility_date = "2026-07-17"
 
